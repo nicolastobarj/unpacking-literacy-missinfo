@@ -26,5 +26,4 @@ To reproduce the analyses:
 
 ## Notes
 
-- This repository is anonymized for review and does not include author-identifying information.
 - File paths may need minor local adjustment depending on your system setup.
